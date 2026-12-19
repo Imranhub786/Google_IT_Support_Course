@@ -5,3 +5,23 @@ The body or circulatory system of the computer that connects all the pieces toge
 • Ports: The physical connection points on a computer that allow you to plug in external devices like a mouse, keyboard, or USB drive.
 • RAM (Random Access Memory): The computer's short-term memory that temporarily holds active data and running programs for quick access by the CPU.
 • Hard Drive: The long-term storage component that permanently saves all your files, photos, applications, and the operating system even when the power is turned off.
+SDRAM (Synchronous Dynamic Random-Access Memory) is a type of computer memory that synchronizes its operations with the system's CPU clock speed.
+Peripherals are external devices we connect to our computer, like a mouse, keyboard, and monitor.
+
+
+Smaller Unit	  Larger Unit
+
+8 bits	        1 byte
+1,024 bytes	    1 kilobyte (KB)
+1,024 kilobytes	1 megabyte (MB)
+1,024 megabytes	1 gigabyte (GB)
+1,024 gigabytes	1 terabyte (TB)
+
+HDD (Hard Disk Drive): An older type of storage that uses spinning metal disks and a moving needle to read and save data, similar to a record player.
+It is cheap and holds a lot of files, but it is slower and fragile.
+
+SSD (Solid State Drive): A newer type of storage that saves data on electronic microchips with no moving parts, similar to a giant USB flash drive.
+It is much faster, quieter, and tougher, though it costs more.
+
+SATA - (Serial ATA)
+Interface which uses one cable for data transfers
