@@ -25,3 +25,20 @@ It is much faster, quieter, and tougher, though it costs more.
 
 SATA - (Serial ATA)
 Interface which uses one cable for data transfers
+
+
+Standard Data Storage Units
+
+
+Unit	    Symbol	 Decimal Size (Base 10)	  Binary Size (Base 2)	 Real-World Equivalent
+Bit	       b	        1/8 of a byte	         1/8 of a byte	          A single binary digit (0 or 1)
+Byte	     B	         8 bits	               8 bits	                  One text character (e.g., A)
+Kilobyte	 KB	         1,000 Bytes	         1,024 Bytes	            A short plain-text email
+Megabyte	 MB	         1,000 KB	             1,024 KB	                A 3-minute MP3 song (~3 MB)
+Gigabyte	 GB	         1,000 MB	             1,024 MB	                A standard HD movie (~2–4 GB)
+Terabyte	 TB	         1,000 GB	             1,024 GB	                ~250,000 high-resolution photos
+Petabyte	 PB	         1,000 TB	             1,024 TB	                Large enterprise or cloud data centers
+Exabyte	   EB	         1,000 PB	             1,024 PB	                Global internet traffic over days
+Zettabyte	 ZB	         1,000 EB	             1,024 EB	                Total annual global data generation
+Yottabyte	 YB	         1,000 ZB	             1,024 ZB	                Theoretical global-scale data archives
+
